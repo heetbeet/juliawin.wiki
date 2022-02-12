@@ -7,5 +7,5 @@ Currently, the update must be done manually by:
 4. Copy the contents of the Julia binary into `<JuliaWinPath>\packages\julia`.
 
 
-If the update is a Minor version (`1.6.x` -> `1.7.y`) then, in order to have all packages on the new version, copy `Project.toml` from `userdata\.julia\environments\v1.6` to `userdata\.julia\environments\v1.7` (Or do a text merge).
+If the update is a Minor version (`1.6.x` -> `1.7.y`) then, in order to have all packages on the new version, copy `Project.toml` from `userdata\.julia\environments\v1.6` to `userdata\.julia\environments\v1.7` (Or do a text merge). Then on `Julia` do `] up`.
 
