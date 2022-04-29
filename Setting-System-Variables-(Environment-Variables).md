@@ -1,0 +1,1 @@
+This page describes how to set a _System Variable_ / _Environment Variable_ in JuliaWin.
