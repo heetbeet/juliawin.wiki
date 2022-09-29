@@ -3,26 +3,28 @@ This page describes how to set a _System Variable_ / _Environment Variable_ in J
 
 ## JuliaWin Base
 
-The base script (See `activate-juliawin-environment.bat`) defines:
+The base script (See `activate-juliawin-environment.bat`) defines...
 
-```
-juliawin_home = absolute path of base directory
-juliawin_bin = %juliawin_home%\bin
-juliawin_packages = %juliawin_home%\packages
-juliawin_userdata = %juliawin_home%\userdata
-juliawin_sh = juliawin_packages%\git\bin\sh.exe or %PROGRAMFILES<(x86)>%\Git\bin\sh.exe or sh.exe from where git
-juliawin_activated = 1
+Variables for Juliawin internal use:
 
-JULIA_DEPOT_PATH = %juliawin_userdata%\.julia
-CONDA_JL_HOME = %juliawin_packages%\conda
-PYTHON = empty by use of %JULIA_DEPOT_PATH%\config\startup.jl, since bat cannot set empty variables
-```
+ * juliawin_home = _absolute path of base directory_
+ * juliawin_bin = `%juliawin_home%\bin`
+ * juliawin_packages = `%juliawin_home%\packages`
+ * juliawin_userdata = `%juliawin_home%\userdata`
+ * juliawin_sh = `%juliawin_packages%\git\bin\sh.exe`, or `%PROGRAMFILES<(x86)>%\Git\bin\sh.exe`, or `sh.exe` relative to `where git`
+ * juliawin_activated = 1
 
-The following directories are added to `PATH`:
+Variables for internally wrapped programs:
 
- * `%juliawin_packages%\julia\bin`.
- * `%juliawin_packages%\curl\bin`.
- * `%juliawin_packages%\vscode`.
+ * JULIA_DEPOT_PATH = `%juliawin_userdata%\.julia`
+ * CONDA_JL_HOME = `%juliawin_packages%\conda`
+ * PYTHON = set to empty by making use of `%JULIA_DEPOT_PATH%\config\startup.jl` (since cmd can't set empty variables)
+
+Paths added to `PATH`:
+
+ * `%juliawin_packages%\julia\bin`
+ * `%juliawin_packages%\curl\bin`
+ * `%juliawin_packages%\vscode`
 
 ## User Controlled System Variables
 
