@@ -29,5 +29,5 @@ Paths added to `PATH`:
 ## User Controlled System Variables
 
 The user may edit `userdata\startup.cmd` or `userdata\startup.bat` as an auxiliary batch file to set the environment.  
-This allows the user to update the path, add more variables or any other things required before launching Julia or other binaries.
+This allows the user to update the path, add more variables, or run any custom code required before launching Julia or other binaries.
 For the implementation, see https://github.com/heetbeet/juliawin/issues/64.
